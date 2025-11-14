@@ -1,0 +1,65 @@
+header{
+    width: 100%;
+    display: flex;
+    flex-flow: row;
+    height: 90px;
+    align-items: center;
+    background-color: rgb(219, 16, 36);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+
+    .hamburger,
+    .mobile-menu {
+        display: none !important;
+    }
+    
+    .header-content {
+        justify-content: flex-start;
+        display: flex;
+        flex-flow: row;
+        width: 100%;
+        background-color: rgb(219, 16, 36);
+        padding: 0px 10px;
+        gap: 20px;
+    }
+
+    .logo {
+        width: 5%;
+    }
+
+    .logo img {
+        width: 100%;
+    }
+    .desktop-menu {
+        display: flex !important; 
+        width: 95%;
+        margin-left: auto;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 20px;
+        margin-right: 10px;
+        background-color: rgb(219, 16, 36);
+    }
+
+    .desktop-menu .nav-link {
+        display: block;
+        width: fit-content;
+        color: white;
+        font-size: 18px;
+        line-height: 28px;
+        text-decoration: none;
+        transition: color 0.5s;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        direction: ltr;
+        text-transform: uppercase;
+    }
+    
+    .desktop-menu .nav-link:hover {
+        padding: 10px 8px;
+        background-color: darkred;
+                    clip-path: polygon(0 0, 100% 0, 100% 74%, 47% 100%, 0 74%);
+                    border-radius: 10px;
+    }

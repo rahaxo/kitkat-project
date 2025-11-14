@@ -1,0 +1,7 @@
+@import url(./reset.css);
+@import url(./xs/mainxs.css) only screen and (max-width:576px);
+@import url(./sm/mainsm.css) only screen and (min-width:576px) and (max-width:768px);
+@import url(./md/mainmd.css) only screen and (min-width:768px) and (max-width:992px);
+@import url(./lg/mainlg.css) only screen and (min-width:992px) and (max-width:1200px);
+@import url(./xl/mainxl.css) only screen and (min-width:1200px) and (max-width:1400px);
+@import url(./xxl/mainxxl.css) only screen and (min-width:1400px);

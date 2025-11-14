@@ -1,0 +1,169 @@
+footer{
+    width: 100%;
+    display: flex;
+    flex-flow: column;
+    .top{
+        width: 100%;
+        display: flex;
+        flex-flow: column;
+        align-items: center;
+        justify-content: center;
+        background-color: rgb(227, 6, 18);
+        margin-top: 50px;
+        padding: 40px 100px;
+        gap: 30px;
+        .left{
+            display: flex;
+            flex-flow: column;
+            gap: 20px;
+            .top2{
+                width: 100%;
+                margin: 0px 0px 10px;
+                h2{
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size: 24px;
+                color: white;
+                text-align: center;
+                text-transform: uppercase;
+                font-weight: bold;
+                }
+            }
+            .btmtop{
+                width: 100%;
+                display: flex;
+                flex-flow: row;
+                gap: 20px;
+                align-items: flex-end;
+                justify-content: center;
+                a{
+                    width: fit-content;
+                    svg{
+                    width: 20px;
+                    height: 20px;
+                    transition: all 300ms;
+                    }
+                    &:hover{
+                        scale: 1.1;
+                    }
+                }
+                .twitter{
+                    fill: white;
+                }
+            }
+        }
+        .right{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            img{
+                width:200px;
+                height:100px ;
+            }
+        }
+    }
+    .bottom{
+        width: 100%;
+        display: flex;
+        flex-flow: row;
+        padding: 10px 20px;
+        gap: 50px;
+        .div1{
+            width: 10%;
+            img{
+                width: 35px;
+                height: 35px;
+            }
+        }
+        .div23{
+            width: 90%;
+            display: flex;
+            flex-flow: row;
+        .div2{
+            width: 90%;
+            a{
+                width: fit-content;
+                color: black;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                text-decoration: none;
+                font-size: 14px;
+                transition: all 300ms;
+                padding: 2px 0px;
+                &:hover{
+                    text-decoration: underline;
+                }
+            }
+        }
+        .div3{
+            display: none;
+        }
+    }}
+}
+
+.mid {
+    background-color: rgb(219, 16, 36);
+      width: 100%;
+      margin: 3px 0px 0px;
+      font-family: Tahoma, sans-serif;
+      direction: ltr;
+    }
+
+    .accordion-item {
+      margin-bottom: 10px;
+      border-bottom: 1px dashed #ddd;
+      overflow: hidden;
+    }
+
+    .accordion-header {
+      padding: 15px;
+      margin: 0;
+      cursor: pointer;
+      font-size: 18px;
+      user-select: none;
+      position: relative;
+      transition: background-color 0.3s;
+      color: white;
+    }
+
+    .accordion-header:hover {
+      background-color: rgb(176, 4, 21);
+    }
+
+    .accordion-header::after {
+      content: '+';
+      position: absolute;
+      right: 15px;
+      font-weight: bold;
+      font-size: 20px;
+      transition: transform 0.3s;
+    }
+
+    .accordion-header.active::after {
+      content: '−';
+    }
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+      background-color: rgb(219, 16, 36);
+    }
+
+    .accordion-content a {
+      display: block;
+      padding: 12px 15px;
+      text-decoration: none;
+      color: white;
+      border-bottom: 1px solid #eee;
+      transition: background-color 0.2s;
+    }
+
+    .accordion-content a:hover {
+      background-color: rgb(176, 4, 21);
+    }
+
+    .accordion-content a:last-child {
+      border-bottom: none;
+    }
+
+    .accordion-content.open {
+      max-height: 200px; 
+    }
